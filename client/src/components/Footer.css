@@ -1,0 +1,8 @@
+#footer-main {
+  background-color: var(--bg-color);
+}
+
+#footer-container {
+  display: flex;
+  justify-content: center;
+}
