@@ -8,13 +8,13 @@ const serviceRoute = require("./router/service-router");
 const adminRoute = require("./router/admin-router");
 
 const connectDb = require("./utils/db");
-const port = process.env.port;
+const port = process.env.PORT || process.env.port || 5000;
 const errorMiddleware = require("./middlewares/error-middleware");
 
 // let tackle cors
 
 const corsOptions = {
-  origin: "http://localhost:5173",
+  origin: process.env.CLIENT_URL || "http://localhost:5173",
   method: "GET, POST, PUT ,DELETE ,PATCH ,HEAD",
   credentials: true,
 };
