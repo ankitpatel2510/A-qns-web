@@ -1,3 +1,4 @@
+import { API_URL } from "../config";
 import React, { useEffect, useState } from "react";
 import { useAuth } from "../store/auth";
 
@@ -8,10 +9,10 @@ export const AdminContacts = () => {
 
   const getContactData = async () => {
     try {
-      const response = await fetch("http://localhost:5000/api/admin/contacts", {
+      const response = await fetch(`${API_URL}/api/admin/contacts`, {
         method: "GET",
         headers: {
-          Authrization: authorizationToken,
+          Authorization: authorizationToken,
         },
       });
       const data = await response.json();

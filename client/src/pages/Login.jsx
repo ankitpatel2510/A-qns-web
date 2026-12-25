@@ -1,9 +1,10 @@
+import { API_URL } from "../config";
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useAuth } from "../store/auth";
 import { toast } from "react-toastify";
 
-const URL = "http://localhost:5000/api/auth/login";
+const URL = `${API_URL}/api/auth/login`;
 
 export const Login = () => {
   const [user, setUser] = useState({

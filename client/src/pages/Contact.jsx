@@ -1,7 +1,8 @@
+import { API_URL } from "../config";
 import { useState } from "react";
 import { useAuth } from "../store/auth";
 
-const URL = "http://localhost:5000/api/form/contact";
+const URL = `${API_URL}/api/form/contact`;
 
 const defaultContectFormData = {
   username: "",
